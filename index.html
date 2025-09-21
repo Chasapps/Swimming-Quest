@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sydney Harbour Pools Passport (Rough Draft)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>Harbour Pools Passport</h1>
+    <p class="subtitle">Tick off the Sydney Harbour (and Middle Harbour) swims</p>
+  </header>
+
+  <main>
+    <section class="card controls">
+      <div class="row">
+        <div class="progress-wrap">
+          <div id="progressLabel">0 / 0 visited</div>
+          <div class="progress">
+            <div id="progressBar" class="bar" style="width:0%"></div>
+          </div>
+        </div>
+        <div class="actions">
+          <button id="exportBtn" class="secondary">Export progress</button>
+          <button id="importBtn" class="secondary">Import progress</button>
+          <input type="file" id="importFile" accept=".json,application/json" style="display:none">
+          <button id="printBtn">Print passport</button>
+          <button id="resetBtn" class="danger small">Reset</button>
+        </div>
+      </div>
+      <div class="row filters">
+        <input id="searchBox" type="search" placeholder="Search name or suburb…" />
+        <select id="typeFilter">
+          <option value="">All types</option>
+          <option value="harbour lap pool">Harbour lap pools</option>
+          <option value="harbour baths (netted)">Harbour baths (netted)</option>
+          <option value="tidal harbour pool">Tidal harbour pools</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="grid" class="grid"></section>
+
+    <footer class="muted">
+      <p>This is a rough first draft. The list is not exhaustive—edit <code>pools.json</code> to add/remove spots. All data stored locally in your browser.</p>
+    </footer>
+  </main>
+
+  <template id="cardTpl">
+    <article class="pool card">
+      <div class="card-head">
+        <label class="check">
+          <input type="checkbox" class="visitBox" />
+          <span class="tick"></span>
+        </label>
+        <h3 class="name"></h3>
+      </div>
+      <div class="meta">
+        <span class="pill pill-type"></span>
+        <span class="dot">•</span>
+        <span class="suburb"></span>
+      </div>
+      <p class="notes"></p>
+      <div class="extras">
+        <label>Date: <input type="date" class="visitDate"></label>
+        <label>Rating: 
+          <select class="rating">
+            <option value="">—</option>
+            <option>★☆☆☆☆</option>
+            <option>★★☆☆☆</option>
+            <option>★★★☆☆</option>
+            <option>★★★★☆</option>
+            <option>★★★★★</option>
+          </select>
+        </label>
+        <label>Notes: <input type="text" class="userNotes" placeholder="e.g., tide time, jellyfish, kiosk" /></label>
+      </div>
+    </article>
+  </template>
+
+  <script>
+    const LS_KEY = "harbour_pools_passport_v1";
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

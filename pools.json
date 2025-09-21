@@ -1,0 +1,86 @@
+[
+  {
+    "id": "andrew-boy-charlton",
+    "name": "Andrew (Boy) Charlton Pool",
+    "suburb": "The Domain / Woolloomooloo",
+    "type": "harbour lap pool",
+    "notes": "Seasonal outdoor saltwater pool on Woolloomooloo Bay."
+  },
+  {
+    "id": "north-sydney-olympic",
+    "name": "North Sydney Olympic Pool",
+    "suburb": "Milsons Point",
+    "type": "harbour lap pool",
+    "notes": "Iconic pool beside the Harbour Bridge."
+  },
+  {
+    "id": "maccallum",
+    "name": "Maccallum Seawater Pool",
+    "suburb": "Cremorne Point",
+    "type": "tidal harbour pool",
+    "notes": "Historic harbourside pool with timber deck."
+  },
+  {
+    "id": "murray-rose-redleaf",
+    "name": "Murray Rose Pool (Redleaf)",
+    "suburb": "Double Bay",
+    "type": "harbour baths (netted)",
+    "notes": "Pontoon and boardwalks; great for laps and lounging."
+  },
+  {
+    "id": "dawn-fraser-baths",
+    "name": "Dawn Fraser Baths",
+    "suburb": "Balmain",
+    "type": "harbour baths (netted)",
+    "notes": "Australia\u2019s oldest public harbour baths."
+  },
+  {
+    "id": "greenwich-baths",
+    "name": "Greenwich Baths",
+    "suburb": "Greenwich",
+    "type": "harbour baths (netted)",
+    "notes": "Netted beach with kiosk; fees may apply."
+  },
+  {
+    "id": "balmoral-baths",
+    "name": "Balmoral Baths",
+    "suburb": "Balmoral",
+    "type": "harbour baths (netted)",
+    "notes": "Boardwalks and nets in Middle Harbour."
+  },
+  {
+    "id": "northbridge-baths",
+    "name": "Northbridge Baths",
+    "suburb": "Northbridge",
+    "type": "harbour baths (netted)",
+    "notes": "Tidal baths in Middle Harbour; no lane ropes."
+  },
+  {
+    "id": "little-manly-baths",
+    "name": "Little Manly Cove Baths",
+    "suburb": "Manly",
+    "type": "harbour baths (netted)",
+    "notes": "Calm cove swimming with nets; family-friendly."
+  },
+  {
+    "id": "fairlight-pool",
+    "name": "Fairlight Tidal Swimming Pool",
+    "suburb": "Fairlight",
+    "type": "tidal harbour pool",
+    "notes": "Tidal rock pool within the harbour."
+  },
+  {
+    "id": "watsons-bay-baths",
+    "name": "Watsons Bay Baths",
+    "suburb": "Watsons Bay",
+    "type": "harbour baths (netted)",
+    "notes": "Timber boardwalk, harbour views."
+  },
+  {
+    "id": "clontarf-baths",
+    "name": "Clontarf Baths",
+    "suburb": "Clontarf",
+    "type": "harbour baths (netted)",
+    "notes": "Netted enclosure by Clontarf Reserve."
+  }
+]
